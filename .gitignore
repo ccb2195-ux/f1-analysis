@@ -2,3 +2,4 @@ f1_model_data.csv
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+.claude/
